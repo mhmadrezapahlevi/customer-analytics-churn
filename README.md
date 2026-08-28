@@ -1,4 +1,4 @@
-# Project #2 — Customer Analytics & Churn Prediction
+## Customer Analytics & Churn Prediction
 
 Business case, bukan sekadar `KMeans.ipynb -> accuracy -> selesai`.
 
@@ -158,8 +158,3 @@ Ditambahkan nanti jika perlu: SHAP, FastAPI.
 - Distribusi segmen (rule-based): Champions ~31%, Loyal ~22%, Lost ~20%, At Risk ~15%, Potential ~7%, Hibernating ~4%
 - Distribusi cluster (K-Means): High Value ~37%, Regular ~34%, At Risk ~17%, Low Engagement ~13%
 - Customer dengan churn probability >= 0.5: ~2.130 dari 5.000 (~43%)
-
-## Kaitan dengan Project #1
-> Project #1 (Retail Sales Analytics): "Saya bisa menganalisis data bisnis."
-> Project #2 (Customer Analytics & Churn Prediction): "Saya bisa melakukan customer
-> analytics dan menggunakan machine learning untuk menjawab pertanyaan bisnis."
