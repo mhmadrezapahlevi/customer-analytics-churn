@@ -151,7 +151,7 @@ jupyter notebook notebooks/01_data_understanding.ipynb
 Python (Pandas, NumPy) - Matplotlib - SQL (DuckDB/PostgreSQL) - Scikit-learn - Power BI - Git/GitHub.
 Ditambahkan nanti jika perlu: SHAP, FastAPI.
 
-## Hasil Kunci (dari run notebook)
+## Hasil Kunci
 - Total customer: 5.000
 - Distribusi segmen (rule-based): Champions ~31%, Loyal ~22%, Lost ~20%, At Risk ~15%, Potential ~7%, Hibernating ~4%
 - Distribusi cluster (K-Means): High Value ~37%, Regular ~34%, At Risk ~17%, Low Engagement ~13%
