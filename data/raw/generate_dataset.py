@@ -1,20 +1,3 @@
-"""
-generate_dataset.py
---------------------
-Menghasilkan dataset transaksi customer sintetis untuk Project #2:
-Customer Analytics & Churn Prediction.
-
-Dataset ini didesain agar KONSISTEN dengan Project #1 (Retail Sales Analytics):
-- Nama kolom, kategori produk, dan gaya data sengaja dibuat mirip,
-  seolah-olah berasal dari perusahaan retail/e-commerce yang sama.
-- Berisi pola customer yang realistis: ada yang loyal (frequency tinggi,
-  recency rendah), ada yang mulai tidak aktif (recency tinggi), dan ada
-  yang sudah lama churn -- sehingga label churn nantinya tidak sekadar
-  hasil random, tapi punya struktur yang bisa dipelajari model.
-
-Output: data/raw/transactions.csv
-"""
-
 import numpy as np
 import pandas as pd
 from datetime import timedelta
