@@ -1,11 +1,9 @@
 ## Customer Analytics & Churn Prediction
 
-Business case, bukan sekadar `KMeans.ipynb -> accuracy -> selesai`.
-
 ## Business Scenario
 
-Kamu berperan sebagai **Data Analyst di perusahaan retail/e-commerce Indonesia**
-(konsisten dengan dataset Project #1). Management punya 5 pertanyaan:
+berperan sebagai **Data Analyst di perusahaan retail/e-commerce Indonesia**
+(konsisten dengan dataset Project sebelumnya). Management punya 5 pertanyaan:
 
 1. Siapa customer paling bernilai?
 2. Customer mana yang mulai tidak aktif?
