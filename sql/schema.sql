@@ -1,9 +1,3 @@
--- =====================================================================
--- schema.sql
--- Skema tabel untuk Customer Analytics & Churn Prediction
--- Cocok dijalankan di DuckDB atau PostgreSQL
--- =====================================================================
-
 DROP TABLE IF EXISTS transactions;
 
 CREATE TABLE transactions (
@@ -20,10 +14,7 @@ CREATE TABLE transactions (
     signup_date   DATE
 );
 
--- Contoh load data (DuckDB):
--- COPY transactions FROM 'data/raw/transactions.csv' (HEADER, DELIMITER ',');
 
--- View turunan: 1 baris = 1 order (bukan 1 item), untuk mempermudah query RFM
 CREATE OR REPLACE VIEW orders AS
 SELECT
     customer_id,
