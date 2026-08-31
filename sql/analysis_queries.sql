@@ -1,9 +1,3 @@
--- =====================================================================
--- analysis_queries.sql
--- Query untuk menjawab pertanyaan-pertanyaan management (lihat README).
--- Ditulis dalam dialek DuckDB/PostgreSQL.
--- =====================================================================
-
 -- ------------------------------------------------------------------
 -- Q1. "Siapa customer paling bernilai?"
 -- Top 20 customer berdasarkan total belanja (monetary)
